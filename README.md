@@ -12,7 +12,7 @@ The business processes wallet transactions but lacks a clear understanding of cu
 ## Project Objectives
 
 - Evaluate overall wallet transaction activity and outcomes.
-- Analyse customer transaction behaviour and payment preferences.
+- Analyz e customer transaction behaviour and payment preferences.
 - Compare transaction activity across payment methods and channels.
 - Examine state-based transaction patterns.
 - Identify transaction trends.
@@ -37,3 +37,10 @@ The project uses a Star Schema data model, with `FactTransactions` as the centra
 
 ![Fintech Data Model](Images/Fintech-data-model.jpg)
 
+## Analysis Process
+
+ Firstly, i imported the fintech dataset into Power BI then used Power Query to clean and transform the data. Next i built a Star Schema data model and developed   DAX measures for key performance indicators and analysis. Then i created interactive dashboards to explore transaction activities and business insights.
+
+## Project Files
+
+[View Interactive Dashboard](https://app.powerbi.com/links/HA9LC_WilE?ctid=93665869-adf5-441d-be08-79d9da3810ff&pbi_source=linkShare)
