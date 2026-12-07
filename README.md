@@ -12,7 +12,7 @@ The business processes wallet transactions but lacks a clear understanding of cu
 ## Project Objectives
 
 - Evaluate overall wallet transaction activity and outcomes.
-- Analyz e customer transaction behaviour and payment preferences.
+- Analyze customer transaction behaviour and payment preferences.
 - Compare transaction activity across payment methods and channels.
 - Examine state-based transaction patterns.
 - Identify transaction trends.
