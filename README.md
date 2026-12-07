@@ -35,6 +35,5 @@ The business processes wallet transactions but lacks a clear understanding of cu
 
 The project uses a Star Schema data model, with `FactTransactions` as the central fact table connected to dimension tables for customers, merchants, payment methods, locations, transaction status, and dates.
 
-![Fintech Data Model](Images/Fintech-Data-Model.png)
-7. Which locations contribute the most transaction activity?
-8. What patterns can be observed in transactions flagged for potential fraud?
+![Fintech Data Model](Images/Fintech-data-model.jpg)
+
